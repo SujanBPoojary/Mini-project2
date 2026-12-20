@@ -10,7 +10,7 @@ public class Room implements Billable
         this.roomtype = roomtype;
         this.isbooked = false;  
     }
-    public double calculatebill(int nights)
+    public double calculatebill(int noofnights)
     {
         return nights * 1000;
     }

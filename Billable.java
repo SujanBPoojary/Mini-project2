@@ -1,4 +1,4 @@
 public interface Billable
 {
-    public double calculatebill(int nights);
+    public double  calculatebill(int noofnights);
 }
