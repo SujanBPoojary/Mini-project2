@@ -1,18 +1,32 @@
-public class Room implements Billable
-{
-    int room;
-    String roomtype;
-    boolean isbooked;
+public class Room implements Billable {
+    private int roomNumber;
+    private String roomType;
+    private boolean isBooked;
 
-    Room(int room,String roomtype,boolean isbooked)
-    {
-        this.room = room;
-        this.roomtype = roomtype;
-        this.isbooked = false;  
+    public Room(int roomNumber, String roomType) {
+        this.roomNumber = roomNumber;
+        this.roomType = roomType;
+        this.isBooked = false;
     }
-    public double calculatebill(int noofnights)
-    {
+
+    @Override
+    public double calculateBill(int nights) {
         return nights * 1000;
     }
 
+    public int getRoomNumber() {
+        return roomNumber;
+    }
+
+    public String getRoomType() {
+        return roomType;
+    }
+
+    public boolean isBooked() {
+        return isBooked;
+    }
+
+    public void setBooked(boolean booked) {
+        this.isBooked = booked;
+    }
 }
