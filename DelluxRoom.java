@@ -4,7 +4,7 @@ public class DelluxRoom extends Room {
     }
 
     @Override
-    public double calculateBill(int nights) {
+    public double calculatebill(int nights) {
         return nights * 2000;
     }
 }

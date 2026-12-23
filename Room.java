@@ -10,7 +10,7 @@ public class Room implements Billable {
     }
 
     @Override
-    public double calculateBill(int nights) {
+    public double calculatebill(int nights) {
         return nights * 1000;
     }
 
